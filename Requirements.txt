@@ -1,0 +1,2 @@
+yfinance
+openpy1
